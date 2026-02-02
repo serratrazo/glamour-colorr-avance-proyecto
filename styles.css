@@ -1,0 +1,672 @@
+/* =======================
+   ESTILOS GENERALES
+======================= */
+body {
+  font-family: 'Verdana', sans-serif;
+  background-color: #fff0f5;
+  margin: 0;
+  padding: 0;
+  color: #222;
+}
+
+body.dark {
+  background-color: #222;
+  color: #fff;
+}
+
+/* =======================
+   HEADER
+======================= */
+header {
+  background-color: #c71585;
+  color: #fff;
+  text-align: center;
+  padding: 30px;
+}
+
+.logo-cuadrado {
+  width: 200px;
+  height: 200px;
+  border-radius: 8px;
+}
+
+/* =======================
+   PROYECTOS
+======================= */
+#proyectos {
+  padding: 40px;
+  text-align: center;
+}
+
+#proyectos h2 {
+  color: #c71585;
+}
+
+.titulo-morado {
+  color: #8b008b;
+}
+
+.link-morado {
+  color: #8b008b;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.link-morado:hover {
+  text-decoration: underline;
+  color: #a020f0;
+}
+
+#proyectos article {
+  background-color: #ffe4e1;
+  border: 2px solid #c71585;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  box-shadow: 0 4px 10px rgba(199, 21, 133, 0.2);
+}
+
+#proyectos img {
+  width: 150px;
+  border-radius: 8px;
+  margin: 10px 0;
+  border: 2px solid #c71585;
+  box-shadow: 0 4px 10px rgba(199, 21, 133, 0.3);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+#proyectos img:hover {
+  transform: scale(1.08) translateY(-6px);
+  box-shadow: 0 8px 20px rgba(199, 21, 133, 0.5);
+}
+
+/* =======================
+   PRODUCTOS
+======================= */
+#productos {
+  background-color: #ffe4e1;
+  border: 2px solid #c71585;
+  border-radius: 12px;
+  padding: 30px;
+  margin: 40px auto;
+  max-width: 600px;
+  box-shadow: 0 4px 10px rgba(199, 21, 133, 0.2);
+  text-align: center;
+}
+
+#productos h2 {
+  color: #c71585;
+  margin-bottom: 20px;
+}
+
+#productos input,
+#productos select {
+  width: 80%;
+  font-size: 18px;
+  padding: 12px 14px;
+  margin: 10px auto;
+  border: 2px solid #c71585;
+  border-radius: 8px;
+  display: block;
+}
+
+#productos select option {
+  font-size: 80px;
+  padding: 10px 12px;
+}
+
+#productos button {
+  padding: 10px 15px;
+  background-color: #c71585;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin: 8px;
+}
+
+#productos button:hover {
+  background-color: #8b008b;
+}
+
+.error-mensaje {
+  color: #c71585;
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+#contador {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #8b008b;
+}
+
+#listaProductos {
+  margin-top: 20px;
+  padding: 0;
+  list-style: none;
+}
+
+#listaProductos li {
+  background: #fff;
+  margin: 10px 0;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 2px solid #c71585;
+  box-shadow: 0 4px 8px rgba(199, 21, 133, 0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+#listaProductos li span {
+  font-weight: bold;
+  color: #8b008b;
+  font-size: 18px;
+}
+
+/* Botones de acción */
+.acciones button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  margin-left: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.acciones button:hover {
+  transform: scale(1.2);
+}
+
+/* =======================
+   CONTACTO
+======================= */
+#contacto {
+  background-color: #ffe4e1;
+  border: 2px solid #c71585;
+  border-radius: 12px;
+  padding: 30px;
+  margin: 40px auto;
+  max-width: 600px;
+  box-shadow: 0 4px 10px rgba(199, 21, 133, 0.2);
+}
+
+#contacto h2 {
+  color: #c71585;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#contacto label {
+  font-weight: bold;
+  color: #8b008b;
+  margin-top: 10px;
+  display: block;
+}
+
+#contacto input,
+#contacto textarea {
+  width: 100%;
+  font-size: 16px;
+  padding: 10px;
+  margin: 8px 0;
+  border: 2px solid #c71585;
+  border-radius: 8px;
+}
+
+.error-grande {
+  display: none;
+  background-color: #ff69b4;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+input:invalid + .error-grande,
+textarea:invalid + .error-grande {
+  display: block;
+}
+
+input:invalid,
+textarea:invalid {
+  outline: none;
+  box-shadow: none;
+}
+
+#contacto button {
+  padding: 10px 15px;
+  background-color: #c71585;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+#contacto button:hover {
+  background-color: #8b008b;
+}
+
+/* =======================
+   FOOTER
+======================= */
+footer {
+  background-color: #c71585;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+footer ul {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 0;
+}
+
+footer li {
+  list-style: none;
+}
+
+footer img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  border: 2px solid #fff;
+}
+
+footer img:hover {
+  transform: scale(1.2);
+}
+
+/* =======================
+   MODO OSCURO
+======================= */
+body.dark header {
+  background-color: #111;
+}
+
+body.dark #contacto,
+body.dark #proyectos,
+body.dark #productos {
+  background-color: #333;
+  color: #fff;
+  border: 1px solid #888;
+}
+
+body.dark li {
+  background: #444;
+  border: 1px solid #888;
+}
+
+body.dark button {
+  background-color: #555;
+}
+
+body.dark button:hover {
+  background-color: #777;
+}
+
+body.dark .error-mensaje,
+body.dark .error-grande {
+  background-color: transparent;
+  color: #ff6b6b;
+}
+
+body.dark #proyectos img {
+  border: 2px solid #ff6b6b;
+  box-shadow: 0 4px 10px rgba(255, 107, 107, 0.4);
+}
+
+
+
+
+/* =======================
+   LOGIN - ESTILOS GENERALES
+======================= */
+body.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* =======================
+   CONTENEDOR DE LOGIN
+======================= */
+.login-container {
+  background-color: #ffe4e1;
+  border: 2px solid #c71585;
+  border-radius: 12px;
+  padding: 40px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 4px 10px rgba(199, 21, 133, 0.2);
+  text-align: center;
+  margin: 0 auto;
+  position: relative;
+}
+
+body.dark .login-container {
+  background-color: #333;
+  color: #fff;
+  border: 1px solid #888;
+}
+
+/* =======================
+   LOGO LOGIN
+======================= */
+.login-container .logo {
+  margin-bottom: 20px;
+}
+
+.login-container .logo span {
+  font-size: 80px;
+  display: block;
+}
+
+.login-container h1 {
+  margin: 15px 0 10px 0;
+  color: #c71585;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+body.dark .login-container h1 {
+  color: #ff69b4;
+}
+
+.login-container p {
+  margin-bottom: 25px;
+  color: #8b008b;
+  font-size: 17px;
+}
+
+body.dark .login-container p {
+  color: #ccc;
+}
+
+/* =======================
+   BOTONES SOCIALES LOGIN
+======================= */
+.login-container .buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.login-container .btn-secondary {
+  background-color: #fff;
+  border: 2px solid #c71585;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  flex: 1;
+  font-weight: bold;
+  color: #8b008b;
+  transition: all 0.3s ease;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.login-container .btn-secondary:hover {
+  background-color: #c71585;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(199, 21, 133, 0.3);
+}
+
+body.dark .login-container .btn-secondary {
+  background-color: #444;
+  border: 1px solid #888;
+  color: #fff;
+}
+
+body.dark .login-container .btn-secondary:hover {
+  background-color: #555;
+}
+
+/* =======================
+   SEPARADOR LOGIN
+======================= */
+.login-container .separador {
+  display: flex;
+  align-items: center;
+  margin: 25px 0;
+  color: #8b008b;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.login-container .separador::before,
+.login-container .separador::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid #c71585;
+  margin: 0 15px;
+}
+
+body.dark .login-container .separador {
+  color: #ccc;
+}
+
+body.dark .login-container .separador::before,
+body.dark .login-container .separador::after {
+  border-bottom: 1px solid #888;
+}
+
+/* =======================
+   FORMULARIO LOGIN
+======================= */
+.login-container form {
+  text-align: left;
+}
+
+.login-container label {
+  display: block;
+  margin-top: 18px;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #8b008b;
+  font-size: 15px;
+}
+
+body.dark .login-container label {
+  color: #ff69b4;
+}
+
+.login-container input {
+  width: 100%;
+  font-size: 16px;
+  padding: 14px 16px;
+  border: 2px solid #c71585;
+  border-radius: 8px;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+.login-container input:focus {
+  outline: none;
+  border-color: #8b008b;
+  box-shadow: 0 0 8px rgba(199, 21, 133, 0.3);
+}
+
+body.dark .login-container input {
+  background-color: #444;
+  color: #fff;
+  border: 1px solid #888;
+}
+
+body.dark .login-container input:focus {
+  border-color: #ff69b4;
+  box-shadow: 0 0 8px rgba(255, 105, 180, 0.3);
+}
+
+/* =======================
+   BOTÓN PRINCIPAL LOGIN
+======================= */
+.login-container .btn-primary {
+  background-color: #c71585;
+  color: #fff;
+  border: none;
+  padding: 14px 20px;
+  width: 100%;
+  margin-top: 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 17px;
+  transition: all 0.3s ease;
+}
+
+.login-container .btn-primary:hover {
+  background-color: #8b008b;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(199, 21, 133, 0.4);
+}
+
+body.dark .login-container .btn-primary {
+  background-color: #555;
+}
+
+body.dark .login-container .btn-primary:hover {
+  background-color: #777;
+}
+
+/* =======================
+   MENSAJES DE ERROR LOGIN
+======================= */
+.login-container .error-mensaje {
+  color: #c71585;
+  font-weight: bold;
+  font-size: 13px;
+  margin-top: 6px;
+  display: none;
+}
+
+body.dark .login-container .error-mensaje {
+  color: #ff6b6b;
+}
+
+.login-container .success-message {
+  background-color: #c71585;
+  color: white;
+  padding: 14px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  display: none;
+  animation: slideIn 0.3s ease;
+}
+
+body.dark .login-container .success-message {
+  background-color: #555;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =======================
+   ENLACES LOGIN
+======================= */
+.login-container .help-link {
+  display: block;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #8b008b;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.login-container .help-link:hover {
+  text-decoration: underline;
+  color: #c71585;
+}
+
+body.dark .login-container .help-link {
+  color: #ff69b4;
+}
+
+/* =======================
+   TOGGLE MODO OSCURO
+======================= */
+.dark-mode-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #c71585;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(199, 21, 133, 0.3);
+  z-index: 1000;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dark-mode-toggle:hover {
+  background-color: #8b008b;
+  transform: translateY(-2px);
+}
+
+body.dark .dark-mode-toggle {
+  background-color: #555;
+}
+
+body.dark .dark-mode-toggle:hover {
+  background-color: #777;
+}
+
+/* =======================
+   CENTRADO RESPONSIVO
+======================= */
+@media (max-width: 768px) {
+  .login-container {
+    max-width: 90%;
+    padding: 30px 25px;
+  }
+  
+  .login-container .logo span {
+    font-size: 60px;
+  }
+  
+  .login-container h1 {
+    font-size: 26px;
+  }
+  
+  .dark-mode-toggle {
+    padding: 10px 15px;
+    font-size: 13px;
+  }
+}
